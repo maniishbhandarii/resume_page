@@ -21,4 +21,4 @@ No external CSS or JavaScript is used.
 
 Below is a preview of the webpage:
 
-![Portfolio Screenshot](./screenshot.png)
+![Portfolio Screenshot](./Screenshot.png)
